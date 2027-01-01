@@ -62,10 +62,10 @@ export default function Footer() {
               CONTACT
             </h4>
             <ul className="mt-6 space-y-3.5">
-              <li className="flex items-start gap-3 text-[13px] text-white/70 font-light">
+              {/* <li className="flex items-start gap-3 text-[13px] text-white/70 font-light">
                 <Icon icon="ph:phone-bold" className="text-[#FFC107] text-[16px] mt-0.5 shrink-0" />
                 <a href="tel:+919090119355">Phone / WhatsApp — +91 9090119355</a>
-              </li>
+              </li> */}
               <li className="flex items-start gap-3 text-[13px] text-white/70 font-light">
                 <Icon icon="ph:envelope-simple-bold" className="text-[#FFC107] text-[16px] mt-0.5 shrink-0" />
                 <a href="mailto:Guardianway.support@gmail.com">Email — guardianway.support@gmail.com</a>
